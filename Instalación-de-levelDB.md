@@ -1,4 +1,4 @@
-## **Instalación de levelDB**
+## **Guia de instalacion leveldb**
 
 sudo apt-get install git-core libsnappy-dev
 
