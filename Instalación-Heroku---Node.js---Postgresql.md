@@ -1,4 +1,4 @@
-# INSTALACION HEROKU + NODE.JS + POSTGRESQL
+# Instalación Heroku + Node.js + Postgresql
 
 ## 1- Descargar el proyecto del GitHub:   
  
