@@ -1,0 +1,23 @@
+**1. Descargar el repositorio**
+git clone https://github.com/google/googletest.git
+
+**2. Compilar la libreria** 
+
+cd googletest
+
+cmake -DBUILD_SHARED_LIBS=ON .
+make
+cd googletest
+
+sudo cp -a include/gtest /usr/include
+
+cmake -DBUILD_SHARED_LIBS=ON .
+make
+sudo cp -a libgtest_main.so libgtest.so /usr/lib/
+
+**3. Updatear la cache del linker**
+$ sudo ldconfig -v | grep gtest
+
+Deberiamos ver esto
+libgtest.so.0 -> libgtest.so.0.0.0
+libgtest_main.so.0 -> libgtest_main.so.0.0.0
