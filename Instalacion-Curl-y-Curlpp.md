@@ -5,7 +5,7 @@ sudo apt-get install libcurl4-openssl-dev libboost-all-dev
 ```
 Descargar y destarear curl
 ```
-wget http://curlpp.googlecode.com/files/curlpp-0.7.3.tar.gz
+wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/curlpp/curlpp-0.7.3.tar.gz
 tar zxf curlpp-0.7.3.tar.gz
 ```
 Instalar
