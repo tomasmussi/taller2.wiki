@@ -7,6 +7,9 @@
 
         sudo easy_install pip
 
+         Aclaración: si no funciona instalar sudo apt-get install python-setuptools
+
+
 * Instalar nose
 
         pip install nose
