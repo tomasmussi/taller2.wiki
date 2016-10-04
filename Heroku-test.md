@@ -13,7 +13,9 @@
 * Instalar nose
 
         pip install nose
-
+        
+        sudo pip install requests                         
+        sudo pip install -U mock
 
 **Prueba de test:**
 
