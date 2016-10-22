@@ -1,9 +1,11 @@
 Bajar ultima version de: http://log4cpp.sourceforge.net/
 
-./configure
+sudo ./configure
 
-make
+sudo make
 
-make check
+sudo make check
 
-make install
+sudo make install
+
+sudo ldconfig
