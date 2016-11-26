@@ -51,16 +51,16 @@ para volver al usuario -> alfredo@alfredo-GFAST:/home/alfredo/Jobify/taller2/Sha
 
     npm install  
 
-## 5- Ingresar a la carpeta taller2/SharedServer y ejecutar:
+## 6- Ingresar a la carpeta taller2/SharedServer y ejecutar:
   
     heroku local database  
 
-## 6- Luego ejecutar:
+## 7- Luego ejecutar:
   
     heroku local web
   
 
-## 7- Ingresar a: 
+## 8- Ingresar a: 
   
     http://localhost:5000/
   
