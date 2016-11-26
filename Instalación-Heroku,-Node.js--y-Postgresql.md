@@ -46,7 +46,10 @@ ejecutar:
     exit
   
 para volver al usuario -> alfredo@alfredo-GFAST:/home/alfredo/Jobify/taller2/SharedServerHeroku$
-  
+
+## 5 - Instalar dependencias de Node
+
+    npm install  
 
 ## 5- Ingresar a la carpeta taller2/SharedServer y ejecutar:
   
